@@ -21,7 +21,6 @@
     - networkmanager
     - firewalld
     - ssh
-    - hdhomerun
     - mail
     - sysctl
     - logrotate
